@@ -154,6 +154,6 @@ class MyspiderSpider(scrapy.Spider):
 
 ```
 8. To run the spider:
-`
+```
 scrapy crawl myspider -s MYSQL_HOST='localhost' -s MYSQL_USER='root' -s MYSQL_PASSWORD='root' -s MYSQL_DATABASE='scraped_data'
-`
+```
