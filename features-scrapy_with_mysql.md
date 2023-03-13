@@ -1,4 +1,4 @@
-### scrapy_tutorial/spiders/myspider.py
+**scrapy_tutorial/spiders/myspider.py**
 ```
 import scrapy
 
@@ -38,7 +38,7 @@ The spider creates a new 'PortfolioItem' object for each item it extracts and as
 Overall, this spider is designed to extract portfolio data from the scm-mm.com website and store it in a structured format using Scrapy's item pipeline.
 
 ***
-### scrapy_tutorial/items.py
+**scrapy_tutorial/items.py**
 ```
 import scrapy
 
@@ -57,7 +57,7 @@ Each attribute is defined as a Scrapy Field object, which can hold data of vario
 
 
 ***
-### scrapy_tutorial/pipelines.py
+**scrapy_tutorial/pipelines.py**
 ```
 import mysql.connector
 
